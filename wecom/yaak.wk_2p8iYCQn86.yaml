@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_2p8iYCQn86
+createdAt: 2025-12-30T01:51:22.506923
+updatedAt: 2025-12-30T01:51:22.506924
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: 企业微信
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

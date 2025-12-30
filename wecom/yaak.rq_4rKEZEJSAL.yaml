@@ -1,0 +1,41 @@
+type: http_request
+model: http_request
+id: rq_4rKEZEJSAL
+createdAt: 2025-12-30T01:52:56.781873
+updatedAt: 2025-12-30T01:58:10.594442
+workspaceId: wk_2p8iYCQn86
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "msgtype": "markdown",
+      "markdown": {
+        "content": "xxxx"
+      }
+    }
+bodyType: application/json
+description: '[object Object]'
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+- enabled: true
+  name: Accept
+  value: application/json
+  id: null
+method: POST
+name: webhook
+sortPriority: 0.0
+url: ${[baseUrl]}/cgi-bin/webhook/send
+urlParameters:
+- enabled: true
+  name: key
+  value: 1c704e23-8586-4d90-a14d-d176716844cb
+  id: bV0rqGeeab
+- enabled: true
+  name: ''
+  value: ''
+  id: uQrbHBET9k
